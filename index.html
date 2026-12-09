@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4c101d">
+<title>زعفران زرین فرزیان | خرید زعفران اصیل</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Vazirmatn,sans-serif;
+background:#fffaf4;color:#351820;
+}
+header{
+background:#49101e;color:white;padding:16px 7%;
+display:flex;align-items:center;justify-content:space-between;
+flex-wrap:wrap;gap:12px;
+}
+.logo{font-size:23px;font-weight:800;color:#f5d17c}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{
+background:linear-gradient(120deg,#310d24,#70172c,#351044);
+color:white;padding:55px 7%;
+display:grid;grid-template-columns:1fr 1fr;
+align-items:center;gap:35px;
+}
+.hero h1{font-size:clamp(28px,4vw,47px);line-height:1.7;color:#f8d78e}
+.hero p{line-height:2.2;color:#f5e5e9;margin-top:12px}
+.hero .tag{color:#eac16e;font-weight:bold}
+.hero img{
+width:100%;height:390px;object-fit:cover;
+object-position:center 35%;border-radius:20px;
+border:3px solid #d5ad5d;
+}
+.btn{
+display:inline-block;background:linear-gradient(120deg,#f6d78e,#c99439);
+color:#41121c;padding:13px 25px;border-radius:30px;
+text-decoration:none;font-weight:800;margin-top:22px;
+}
+.section{padding:65px 7%;text-align:center}
+.section h2{font-size:29px;color:#68182b}
+.subtitle{color:#917b75;margin:12px 0 35px}
+.products{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:22px;max-width:1100px;margin:auto;
+}
+.card{
+background:white;border:1px solid #eee0cc;
+border-radius:19px;padding:27px 15px;
+box-shadow:0 7px 25px #4b18200c;
+transition:.25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px #4b182022}
+.weight{
+width:75px;height:75px;border-radius:50%;
+background:linear-gradient(135deg,#781d35,#3d1022);
+color:#f6d78e;display:grid;place-items:center;
+font-size:24px;font-weight:800;margin:0 auto 17px;
+border:3px solid #d7ad60;
+}
+.card h3{font-size:19px;margin-bottom:9px}
+.card p{color:#927d73;font-size:13px}
+.price{font-weight:800;color:#8b2538;margin-top:17px}
+.buy{
+display:block;background:#168b52;color:white;
+text-decoration:none;padding:12px 10px;
+border-radius:10px;margin-top:17px;font-weight:700;
+}
+.features{
+background:#f4eadb;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;padding:40px 7%;text-align:center;
+}
+.feature{padding:18px}
+.feature span{font-size:30px}
+.feature h3{color:#6c1a2e;margin:10px}
+.feature p{font-size:13px;color:#796b62;line-height:2}
+.about{max-width:850px;margin:auto;line-height:2.5;color:#6b5952}
+footer{
+background:#35101c;color:white;text-align:center;
+padding:35px 15px;line-height:2.5;
+}
+footer strong{color:#f4d28c}
+.float{
+position:fixed;bottom:18px;left:18px;
+background:#159b5b;color:white;
+padding:13px 19px;border-radius:40px;
+text-decoration:none;font-weight:bold;
+box-shadow:0 5px 20px #0003;z-index:10;
+}
+@media(max-width:700px){
+.hero{grid-template-columns:1fr;padding:40px 6%}
+.hero img{height:320px}
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.section{padding:48px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">✦ زرین فرزیان ✦</div>
+<nav>
+<a href="#home">صفحه اصلی</a>
+<a href="#products">محصولات</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">ارتباط با ما</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<div class="tag">زعفران اصیل ایرانی</div>
+<h1>زرین فرزیان<br>اصالت در هر رشته</h1>
+<p>
+تجربه عطر، رنگ و طعم زعفران لوکس و صادراتی.
+انتخابی ارزشمند برای خانه و هدیه‌های خاص.
+</p>
+<a href="#products" class="btn">مشاهده محصولات و خرید</a>
+</div>
+
+<div>
+<img src="banner.jpg" alt="زعفران زرین فرزیان">
+</div>
+</section>
+
+<section class="section" id="products">
+<h2>محصولات زرین فرزیان</h2>
+<p class="subtitle">وزن مورد نظر خود را انتخاب کنید و مستقیم سفارش دهید.</p>
+
+<div class="products" id="productList"></div>
+</section>
+
+<section class="features">
+<div class="feature">
+<span>🌺</span>
+<h3>زعفران اصیل</h3>
+<p>توجه به اصالت و کیفیت محصول</p>
+</div>
+<div class="feature">
+<span>💎</span>
+<h3>کیفیت ممتاز</h3>
+<p>انتخابی ارزشمند و خاص</p>
+</div>
+<div class="feature">
+<span>📦</span>
+<h3>ثبت سفارش آسان</h3>
+<p>ثبت مستقیم سفارش از طریق واتساپ</p>
+</div>
+<div class="feature">
+<span>✨</span>
+<h3>بسته‌بندی شیک</h3>
+<p>مناسب استفاده و هدیه دادن</p>
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>درباره زرین فرزیان</h2>
+<p class="about">
+زعفران زرین فرزیان با تمرکز بر عرضه زعفران لوکس و صادراتی،
+تلاش می‌کند تجربه‌ای متفاوت از عطر و طعم زعفران اصیل ایرانی
+را به مشتریان خود ارائه دهد.
+</p>
+</section>
+
+<footer id="contact">
+<strong>زعفران زرین فرزیان</strong>
+<br>
+برای ثبت سفارش و دریافت قیمت روز با ما در ارتباط باشید.
+<br>
+شماره واتساپ: 09351154862
+<br>
+© تمامی حقوق متعلق به زرین فرزیان است.
+</footer>
+
+<a class="float" href="https://wa.me/989351154862" target="_blank">
+✆ سفارش در واتساپ
+</a>
+
+<script>
+const whatsapp = "989351154862";
+
+const products = [
+{weight:"نیم گرم",description:"بسته زعفران نیم گرمی"},
+{weight:"۱ گرم",description:"بسته زعفران یک گرمی"},
+{weight:"۲ گرم",description:"بسته زعفران دو گرمی"},
+{weight:"۳ گرم",description:"بسته زعفران سه گرمی"},
+{weight:"یک مثقال",description:"بسته زعفران یک مثقالی"}
+];
+
+const list = document.getElementById("productList");
+
+products.forEach((product,index)=>{
+const message =
+"سلام، برای خرید زعفران زرین فرزیان با وزن " +
+product.weight + " می‌خواهم سفارش ثبت کنم. لطفاً قیمت و شرایط ارسال را اعلام کنید.";
+
+const link = "https://wa.me/" + whatsapp +
+"?text=" + encodeURIComponent(message);
+
+list.innerHTML += `
+<div class="card">
+<div class="weight">${index===4?"مثقال":product.weight}</div>
+<h3>زعفران ${product.weight}</h3>
+<p>${product.description}</p>
+<div class="price">استعلام قیمت روز</div>
+<a class="buy" href="${link}" target="_blank">
+خرید و سفارش در واتساپ
+</a>
+</div>`;
+});
+</script>
+
+</body>
+</html>
